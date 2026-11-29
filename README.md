@@ -1,7 +1,7 @@
 # RentalRater
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Rate Washington and Oregon property listings as short-term rental investments, with a Buy, Close or Don't buy verdict for each.
@@ -60,7 +60,7 @@ In the Firebase console:
 1. Build → Firestore Database → Create database (production mode).
 2. Firestore → Rules: paste `firestore.rules` and publish.
 3. Authentication → Sign-in method: enable **Google**.
-4. Authentication → Settings → Authorized domains: add `mendus59.github.io`.
+4. Authentication → Settings → Authorized domains: add `patmendus.com`.
 
 Data layout: `users/{uid}` holds your settings and a `tier` field (for paid tiers
 later); `users/{uid}/properties/{id}` holds saved and hand-entered properties.
